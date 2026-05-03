@@ -1,0 +1,8 @@
+.godot/
+build/
+.verify/
+*.import
+*.uid
+export_presets.cfg
+__pycache__/
+.streamlit/secrets.toml
